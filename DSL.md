@@ -39,7 +39,7 @@ This reduction in code not only eases maintenance but also helps maintain a high
 
 # Contexts
 
-Underneath its user-friendly abstraction, Interactify automatically generates a new class encapsulating the specified functionality. For instance, in the each example mentioned earlier, a class like BatchUpdateWidgetStatistics::EachWidget_7382 might be created. This auto-generated class receives the entire context from the parent organizer, which includes:
+Underneath its user-friendly abstraction, Interactify automatically generates a new class encapsulating the specified functionality. For instance, in the each example mentioned earlier, a class like `BatchUpdateWidgetStatistics::EachWidget_7382` might be created. This auto-generated class receives the entire context from the parent organizer, which includes:
 
     - `context.widgets` — the collection being iterated over
     - `context.widget` — the current item in the collection
