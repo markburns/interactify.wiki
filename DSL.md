@@ -21,16 +21,16 @@ class UpdateEachWidget
 end
 ```
 
-This approach led to wrapping classes like UpdateEachWidget, which were both detail-sparse and repetitive, merely abstracting a loop.
+This approach led to wrapping classes like `UpdateEachWidget`, which were both detail-sparse and repetitive, merely abstracting a loop.
 
-With *Interactify*, this is simplified:
+With **Interactify**, this is simplified:
 
 ```ruby
 class BatchUpdateWidgetStatistics
   include Interactify
   
   organize GatherStatistics, 
-    LoadWidgets.promising(:widgets), 
+    LoadWidgets, 
     each(:widgets, UpdateWidget)
 end
 ```
