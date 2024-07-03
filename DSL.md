@@ -78,7 +78,7 @@ class HandleWidgetPurchase
     UpdateWidgetStatistics,
     -> { _1.app_notification = _1.user.app_notifications_enabled },
     self.if(:app_notification, 
-      then: [SendAppNotification, UpdateAppNotificationStatistics]
+      then: [SendAppNotification, UpdateAppNotificationStatistics],
       else: SendEmailNotification
     )
 end
