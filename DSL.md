@@ -37,6 +37,25 @@ end
 
 This reduction in code not only eases maintenance but also helps maintain a high-level focus, simplifying navigation to the exact details without the need to jump across files.
 
+### Context Management
+
+Underneath its user-friendly abstraction, Interactify automatically generates a new class encapsulating the specified functionality. For instance, in the each example mentioned earlier, a class like BatchUpdateWidgetStatistics::EachWidget_7382 might be created. This auto-generated class receives the entire context from the parent organizer, which includes:
+
+    - `context.widgets` — the collection being iterated over
+    - `context.widget` — the current item in the collection
+    - `context.widget_index` — the index of the current item
+
+This setup may initially seem confusing as it provides access to both the entire collection and individual elements simultaneously within the interactor. However, this is consistent with Ruby’s native iteration constructs. Consider the following Ruby code:
+
+```ruby
+widgets.each_with_index do |widget, widget_index|
+  # Inside the block, you have access to 
+  # `widgets`, 
+  # `widget`, and `widget_index`
+  # as well as any other items in the context.
+end
+```
+
 # if
 Handling conditional logic often leads to trivial switching between code paths:
 
