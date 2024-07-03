@@ -1,7 +1,7 @@
-*Interactify* provides a DSL on top of interactor-contracts for commonly used patterns in interactor chains.
+**Interactify** provides a DSL on top of interactor-contracts for commonly used patterns in interactor chains.
 
 # each
-Before *Interactify*, our code often looked like this:
+Before **Interactify**, our code often looked like this:
 
 ```ruby
 class BatchUpdateWidgetStatistics
@@ -65,7 +65,7 @@ class NotifyUser
 end
 ```
 
-*Interactify* streamlines this with:
+**Interactify** streamlines this with:
 
 ```ruby
 class HandleWidgetPurchase
